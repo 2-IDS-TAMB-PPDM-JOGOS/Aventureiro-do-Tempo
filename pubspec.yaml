@@ -1,0 +1,33 @@
+name: game
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/narrador.png
+    - assets/images/aventureiro.png
+    - assets/images/laboratorio.png
+    - assets/images/era_antiga.png
+    - assets/images/placa.png
+    - assets/images/aventureiro_laranja.png
+    - assets/images/era_presente.png
+    - assets/images/placa_presente.png
+    - assets/images/aventureiro_azul.png
+    - assets/images/era_futuro.png
+    - assets/images/placa_futuro.png
+    - assets/images/aventureiro_roxo.png
